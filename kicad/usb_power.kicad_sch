@@ -9412,7 +9412,7 @@
 				)
 			)
 		)
-		(property "Value" "220R"
+		(property "Value" "4K7"
 			(at 116.84 53.34 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10806,7 +10806,7 @@
 				)
 			)
 		)
-		(property "Value" "220R"
+		(property "Value" "4K7"
 			(at 116.84 40.64 90)
 			(show_name no)
 			(do_not_autoplace no)
