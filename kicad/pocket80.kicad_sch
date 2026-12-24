@@ -6,7 +6,7 @@
 	(paper "A4")
 	(title_block
 		(title "Pocket80")
-		(date "2026-11-11")
+		(date "2026-12-24")
 		(rev "C")
 		(company "A.K.")
 	)
@@ -983,7 +983,7 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 53.34) (xy 133.35 52.07)
+			(xy 128.27 52.07) (xy 128.27 121.92)
 		)
 		(stroke
 			(width 0)
@@ -1683,7 +1683,7 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 63.5) (xy 133.35 62.23)
+			(xy 127 62.23) (xy 127 124.46)
 		)
 		(stroke
 			(width 0)
@@ -1893,17 +1893,7 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 63.5) (xy 127 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bc3bd61b-5f7a-4065-b960-fd04ca21a105")
-	)
-	(wire
-		(pts
-			(xy 133.35 52.07) (xy 40.64 52.07)
+			(xy 128.27 52.07) (xy 40.64 52.07)
 		)
 		(stroke
 			(width 0)
@@ -2061,16 +2051,6 @@
 		)
 		(uuid "e368188d-89e1-46c9-b849-3dd264ffbe83")
 	)
-	(wire
-		(pts
-			(xy 128.27 53.34) (xy 128.27 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e3fc889c-430a-44e8-a329-8608e380543b")
-	)
 	(bus
 		(pts
 			(xy 83.82 26.67) (xy 104.14 26.67)
@@ -2130,16 +2110,6 @@
 			(type default)
 		)
 		(uuid "ead53267-c779-47b4-b6d5-87fcf20100bc")
-	)
-	(wire
-		(pts
-			(xy 127 63.5) (xy 127 124.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ed9fa9c7-b07e-49d2-8369-d54991a25b1e")
 	)
 	(bus
 		(pts
@@ -2203,16 +2173,6 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 53.34) (xy 128.27 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fb0c1b30-cbbd-4314-8a7e-0e169626f793")
-	)
-	(wire
-		(pts
 			(xy 40.64 78.74) (xy 209.55 78.74)
 		)
 		(stroke
@@ -2253,7 +2213,7 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 62.23) (xy 40.64 62.23)
+			(xy 127 62.23) (xy 40.64 62.23)
 		)
 		(stroke
 			(width 0)

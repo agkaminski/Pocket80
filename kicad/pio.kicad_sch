@@ -6,7 +6,7 @@
 	(paper "A4")
 	(title_block
 		(title "Pocket80")
-		(date "2026-11-11")
+		(date "2026-12-24")
 		(rev "C")
 		(company "A.K.")
 	)
@@ -4120,7 +4120,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "470R"
+		(property "Value" "1K5"
 			(at 158.75 85.0899 0)
 			(show_name no)
 			(do_not_autoplace no)

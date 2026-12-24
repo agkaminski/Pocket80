@@ -6,7 +6,7 @@
 	(paper "A4")
 	(title_block
 		(title "Pocket80")
-		(date "2026-11-11")
+		(date "2026-12-24")
 		(rev "C")
 		(company "A.K.")
 	)
@@ -4028,10 +4028,10 @@
 			(embedded_fonts no)
 		)
 	)
-	(text_box "Voltage levels:\nHigh   >= 3.95 V\nMedium >= 3.28 V"
+	(text_box "Voltage levels:\nHigh   >= 3.97 V\nMedium >= 3.31 V"
 		(exclude_from_sim no)
-		(at 229.87 111.76 0)
-		(size 20.32 7.62)
+		(at 255.27 112.4034 0)
+		(size 20.32 8.2466)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -4156,6 +4156,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9f1b7c0d-0d35-4dca-8edb-06587784f51e")
+	)
+	(junction
+		(at 208.28 133.35)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ae3177bb-fccd-4239-b595-90cc3b337e78")
 	)
 	(junction
 		(at 86.36 118.11)
@@ -4478,6 +4484,16 @@
 			(type default)
 		)
 		(uuid "2fa9c5d4-b882-469b-931b-60f355113f51")
+	)
+	(wire
+		(pts
+			(xy 208.28 133.35) (xy 208.28 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "310cfca0-2c7d-4e6c-aefa-c2b1412a4cb3")
 	)
 	(wire
 		(pts
@@ -6233,7 +6249,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "68K"
+		(property "Value" "180K"
 			(at 219.71 92.7099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8383,6 +8399,88 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 208.28 143.51 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8f50e715-33f5-4695-b318-6159466d0d2d")
+		(property "Reference" "R46"
+			(at 210.82 142.2399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100K"
+			(at 210.82 144.7799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 206.502 143.51 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 208.28 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 208.28 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "9d157050-2106-4a49-b8c7-c4bf4a393415")
+		)
+		(pin "1"
+			(uuid "f67e3d51-c63a-400d-8337-7b70952c4295")
+		)
+		(instances
+			(project "pocket80"
+				(path "/328c075d-c706-4d2d-bd37-a88a0c604482/c1e7a431-6e5f-4fa2-b435-dab397db0168"
+					(reference "R46")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 158.75 146.05 0)
 		(unit 1)
@@ -8906,7 +9004,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "220K"
+		(property "Value" "100K"
 			(at 219.71 144.7799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9848,6 +9946,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 208.28 147.32 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c2cf1fe3-e3c8-4afd-914c-43acebe4102d")
+		(property "Reference" "#PWR0159"
+			(at 208.28 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 208.28 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 208.28 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 208.28 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 208.28 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c0c72ff5-2c00-4616-85c2-68ad919e2628")
+		)
+		(instances
+			(project "pocket80"
+				(path "/328c075d-c706-4d2d-bd37-a88a0c604482/c1e7a431-6e5f-4fa2-b435-dab397db0168"
+					(reference "#PWR0159")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:VCC")
 		(at 217.17 85.09 0)
 		(unit 1)
@@ -10227,7 +10403,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "47K"
+		(property "Value" "20K"
 			(at 219.71 118.1099 0)
 			(show_name no)
 			(do_not_autoplace no)

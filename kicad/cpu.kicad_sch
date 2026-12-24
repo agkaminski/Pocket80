@@ -6,7 +6,7 @@
 	(paper "A4")
 	(title_block
 		(title "Pocket80")
-		(date "2026-11-11")
+		(date "2026-12-24")
 		(rev "C")
 		(company "A.K.")
 	)
@@ -6222,6 +6222,16 @@
 	)
 	(wire
 		(pts
+			(xy 100.33 173.99) (xy 114.3 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3bc6a2c2-ba8b-4f77-a739-194d14349d4a")
+	)
+	(wire
+		(pts
 			(xy 133.35 90.17) (xy 133.35 100.33)
 		)
 		(stroke
@@ -7742,16 +7752,6 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 173.99) (xy 114.3 173.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f62977b7-d3a5-4be9-bdb5-87072f952983")
-	)
-	(wire
-		(pts
 			(xy 250.19 140.97) (xy 261.62 140.97)
 		)
 		(stroke
@@ -7809,16 +7809,6 @@
 			(type default)
 		)
 		(uuid "fe7c1987-accb-41d6-8849-803e0436aa2d")
-	)
-	(wire
-		(pts
-			(xy 111.76 151.13) (xy 111.76 173.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "feaf213c-f253-4369-a862-482060131743")
 	)
 	(wire
 		(pts
@@ -8429,6 +8419,16 @@
 			(justify right bottom)
 		)
 		(uuid "c6bdd2cd-e970-4e98-870c-ba86559a6917")
+	)
+	(label "~{M1}"
+		(at 101.6 173.99 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "cb007db9-eaa6-4c7f-805f-90913deaca10")
 	)
 	(label "~{IOREQ}"
 		(at 252.73 135.89 0)
@@ -12411,7 +12411,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1K"
+		(property "Value" "2K2"
 			(at 135.89 66.0399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13324,84 +13324,6 @@
 			(project "pocket80"
 				(path "/328c075d-c706-4d2d-bd37-a88a0c604482/9a3557be-87cc-4e29-a56e-71fa34fea172"
 					(reference "Y1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:VCC")
-		(at 111.76 151.13 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "9ecb4ef6-bbe7-48d9-a5c2-fb0d1fa747b7")
-		(property "Reference" "#PWR032"
-			(at 111.76 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "VCC"
-			(at 111.76 146.05 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 111.76 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 111.76 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"VCC\""
-			(at 111.76 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c6aa3465-0f92-4d15-ae7b-9cfc69f43e3a")
-		)
-		(instances
-			(project "pocket80"
-				(path "/328c075d-c706-4d2d-bd37-a88a0c604482/9a3557be-87cc-4e29-a56e-71fa34fea172"
-					(reference "#PWR032")
 					(unit 1)
 				)
 			)
