@@ -32,7 +32,7 @@ reset:
 			ld bc, #0x8000
 			cpi
 			jr nz, $1
-			jr v, $1
+			jp pe, $1
 
 $1:			dec hl
 
