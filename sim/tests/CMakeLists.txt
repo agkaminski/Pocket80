@@ -8,6 +8,8 @@ find_program(SDCC NAMES sdcc sdcc-sdcc)
 if(SDCC)
 	add_test(NAME firmware COMMAND ${CMAKE_CURRENT_SOURCE_DIR}/fw/run.sh
 		${CMAKE_SOURCE_DIR}/../fw ${CMAKE_CURRENT_BINARY_DIR}/fw $<TARGET_FILE:pocket80-cli>)
+	add_test(NAME demo COMMAND ${CMAKE_CURRENT_SOURCE_DIR}/demo/run.sh
+		${CMAKE_CURRENT_BINARY_DIR}/demo $<TARGET_FILE:pocket80-cli>)
 else()
 	message(STATUS "SDCC not found, firmware tests are disabled")
 endif()
